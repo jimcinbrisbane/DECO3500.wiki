@@ -5,10 +5,11 @@ Our program responds to the main problem boaters have when training indoors, nam
 
 ***
 
-
 ## Conference Poster & Promotional Material
 
 ## Prototype & Usage Instructions
+image::https://drive.google.com/file/d/1Abi1WUmvwi6EsVVNnKk2XehxwWkn-4zX/view?usp=drive_link[Prototype]
+
 
 ## Problem and Solution
 
