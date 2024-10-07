@@ -5,7 +5,7 @@ Traditional gym rowing machines do not effectively capture the rhythm, team sync
  
 The target group of the project is the Toowong Rowing Club boaters, who often use static rowing machines for training. By integrating tools such as Arduino, virtual helmsman, background sound, and more, we create a signature experience that elevates the motivation of the boater and synchronizes team movements through virtual helmsman, enhancing the overall training effect and immersion.
 
-## [Conference Poster & Promotional Material](https://github.com/jimcinbrisbane/DECO3500.wiki.git)
+## Conference Poster & Promotional Material
 
 ## Prototype & Usage Instructions
 
