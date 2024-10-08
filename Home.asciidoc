@@ -7,8 +7,13 @@ Our program responds to the main problem boaters have when training indoors, nam
 
 ## Conference Poster & Promotional Material
 
+***
+
 ## Prototype & Usage Instructions
-image::https://github.com/jimcinbrisbane/DECO3500/blob/738cef281f06347acbbd6574f6d50da76a2c4cee/img_wiki_page/prototype.jpg[Prototype]
+* Link to the Prototype
+----
+image::https://github.com/jimcinbrisbane/DECO3500/blob/main/img_wiki_page/framework.jpg[Framework]
+----
 
 
 ## Problem and Solution
