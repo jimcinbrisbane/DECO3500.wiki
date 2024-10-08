@@ -10,7 +10,7 @@ Our program responds to the main problem boaters have when training indoors, nam
 ***
 
 ## Prototype & Usage Instructions
-* Link to the Prototype
+* test[https://github.com/jimcinbrisbane/DECO3500/wiki/Conference-Poster-&-Promotional-Material]
 
 
 
