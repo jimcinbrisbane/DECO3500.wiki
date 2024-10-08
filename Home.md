@@ -8,8 +8,8 @@
 
 ## [Design Process](https://github.com/jimcinbrisbane/DECO3500/wiki/Design-Process)
 
-## Team Contributions
+## [Team Contribution](https://github.com/jimcinbrisbane/DECO3500/wiki/Team-Contribution)
 
-## Conclusion & Reflection
+## [Conclusion & Reflection](https://github.com/jimcinbrisbane/DECO3500/wiki/Conclusion-&-Reflection)
 
-## References
+## [Reference](https://github.com/jimcinbrisbane/DECO3500/wiki/Referenc)
