@@ -14,15 +14,19 @@ In rowing training, the main problems faced by rowers include lack of synchroniz
 To address these issues, we designed the Virtual Cox solution, which focuses on enhancing the synchronicity and training experience of team rowing, specifically through collective collaboration to enhance interaction between rowers. While not fully fulfilling the function of technical feedback, the solution achieved breakthroughs in the following areas: 
  
 ✅ Collective Synchro feedback
+
 The virtual cox solution monitors paddlers' movements through sensors, using visual (such as scene changes) and auditory (such as rhythm cues) feedback to help paddlers maintain team synchro. In particular, synchronicity in group rowing is key, and the solution enhances the group collaboration experience through feedback mechanisms, helping rowers collaborate better with team members, and reducing frustration and decreased training efficiency due to inconsistent movements. 
  
 ✅ Enhanced collective collaboration
+
 The solution further considers the importance of collective collaboration. Based on the high demand for synchronization in team rowing, the virtual coxswinger helps all rowers understand the overall synchronization of the team through collective feedback. This collective collaborative design allows each team member to perceive their own performance in connection with the team, and promotes the common progress of the team. 
  
 ✅ Enhancement of the training environment
+
 Although the final prototype failed to provide real-time technical action feedback, we improved the training environment through motion imaging and feedback mechanisms mentioned in the literature. The solution provides personalized musical and dynamic visual feedback to the paddler that adjusts to the team's synchronization and training progress, enhancing the immersion and movement experience of the paddler, especially the perception and collaboration experience in group movement. 
  
 ✅ Improved training atmosphere
+
 The Virtual Helmsman solution pays special attention to the optimization of the group training atmosphere. By integrating music and visual feedback, the solution provides a more dynamic group training environment for team training, helping boaters improve their motivation for group training. The music and visual feedback not only enhance the individual experience but also enhance the sense of collaboration among team members, further compensating for the monotonous training experience of the rowing machine. 
  
 By enhancing the consideration of collective synchronization and collaboration, the virtual helmsman solution not only improves the training experience for individuals but also creates a more interactive and immersive collective experience for team rowing.
