@@ -11,9 +11,8 @@ Our program responds to the main problem boaters have when training indoors, nam
 
 ## Prototype & Usage Instructions
 * Link to the Prototype
-----
-image::https://github.com/jimcinbrisbane/DECO3500/blob/main/img_wiki_page/framework.jpg[Framework]
-----
+
+
 
 
 ## Problem and Solution
