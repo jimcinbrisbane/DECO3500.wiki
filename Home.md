@@ -18,6 +18,8 @@ Based on Arduino sensors and the Unity engine, the system converts rowers' paddl
 
 ### [Team Contribution](https://github.com/jimcinbrisbane/DECO3500/wiki/Team-Contribution)
 
+### [Stand-ups](https://github.com/jimcinbrisbane/DECO3500/wiki/Stand%E2%80%90ups)
+
 ### [Conclusion & Reflection](https://github.com/jimcinbrisbane/DECO3500/wiki/Conclusion-&-Reflection)
 
 ### [Reference](https://github.com/jimcinbrisbane/DECO3500/wiki/Referenc)
