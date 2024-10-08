@@ -4,7 +4,7 @@
 
 ## [Prototype Access and Instructions](https://github.com/jimcinbrisbane/DECO3500/wiki/Prototype-Access-and-Instructions)
 
-## Problem and Solution
+## [Problem and Solution](https://github.com/jimcinbrisbane/DECO3500/wiki/Problem-and-Solution)
 
 ## Design Process
 
