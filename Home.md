@@ -6,7 +6,7 @@
 
 ## [Problem and Solution](https://github.com/jimcinbrisbane/DECO3500/wiki/Problem-and-Solution)
 
-## Design Process
+## [Design Process](https://github.com/jimcinbrisbane/DECO3500/wiki/Design-Process)
 
 ## Team Contributions
 
