@@ -3,5 +3,5 @@
 * [Problem and Solution](https://github.com/jimcinbrisbane/DECO3500/wiki/Problem-and-Solution)
 * [Design Process](https://github.com/jimcinbrisbane/DECO3500/wiki/Design-Process)
 * [Team Contribution](https://github.com/jimcinbrisbane/DECO3500/wiki/Team-Contribution)
-* [Conclusion and Reflection](https://github.com/jimcinbrisbane/DECO3500/wiki/Conclusion-&-Reflection)
+* [Conclusion & Reflection](https://github.com/jimcinbrisbane/DECO3500/wiki/Conclusion-&-Reflection)
 * [Reference](https://github.com/jimcinbrisbane/DECO3500/wiki/Reference)
