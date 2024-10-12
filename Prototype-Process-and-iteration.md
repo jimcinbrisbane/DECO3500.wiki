@@ -26,9 +26,9 @@
 1.
 2.
 3.
-x. Add drum beat to output line ready. I found out the animation reads off speed data, but the Arduino removes all accidental triggers; hence, it should link to animation
-z. Link them to the animation to ensure accuracy.
-a. Change audio to match virtual realism
-b. Experiment with the bass drop sound
-c. Reverse the bass drop sound to simulate the sound of rowing.
-d. attempt to move the boat via Arduino, but the camera doesn't follow 
+x. Add drum beat to output line ready. I found out the animation reads off speed data, but the Arduino removes all accidental triggers; hence, it should link to the animation
+y. Link them to the animation to ensure accuracy.
+z. Change audio to match virtual realism
+a. Experiment with the bass drop sound
+b. Reverse the bass drop sound to simulate the sound of rowing.
+c. attempt to move the boat via Arduino, but the camera doesn't follow 
