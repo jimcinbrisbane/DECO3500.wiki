@@ -18,4 +18,4 @@ Step 1:
 ## arduino
 1. connect ultra sound sensor and led light on port accord to the script
 2. stick the device on the back of the rowing machine
-![image](https://github.com/user-attachments/assets/c553b586-9391-4c3e-826d-7e039c5eb5ba)
+* ![image](https://github.com/user-attachments/assets/c553b586-9391-4c3e-826d-7e039c5eb5ba)
