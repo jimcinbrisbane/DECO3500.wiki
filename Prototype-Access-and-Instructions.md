@@ -11,11 +11,11 @@ Step 1:
 9. save
 10. run file `python drum.py`
 
-##Unity
-1. record your rowing session with the arduino
+## Unity
+1. record your rowing session with the Arduino
 2. replace the file `Unity/VizProject_v0/Assets/output.txt` with the output of your session
 
-## arduino
+## Arduino
 1. connect ultra sound sensor and led light on port accord to the script
 2. stick the device on the back of the rowing machine
 * ![image](https://github.com/user-attachments/assets/c553b586-9391-4c3e-826d-7e039c5eb5ba)
