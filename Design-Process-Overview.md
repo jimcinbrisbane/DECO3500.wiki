@@ -1,3 +1,5 @@
+（1000 word)
+
 ### UX Goals
 1. Create a context-aware Cox and immersive environment that facilitates the collaborative rowing experience so that the environment and the Cox adapt to both rowers in real-time, ensuring social presence and motivation beyond using a mobile app, a personal V.R. game or reading numbers from the rowing machine. The collective user's rowing speed triggers situational cues to ensure an adaptive and responsive experience. The Cox should dynamically add feedback based on the rower's speed, pace, and surroundings.
 
