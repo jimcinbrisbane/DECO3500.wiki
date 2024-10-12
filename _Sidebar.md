@@ -1,5 +1,6 @@
 * Conference Poster & Promotional Material
 * [Design Process Overview](https://github.com/jimcinbrisbane/DECO3500/wiki/Design-Process-Overview)
+* [Academic papers and secondary research, sources, insights](https://github.com/jimcinbrisbane/DECO3500/wiki/Academic-papers-and-secondary-research,-sources,-insights)
 * [Ethical Consideration](https://github.com/jimcinbrisbane/DECO3500/wiki/Ethical-Consideration)
 * [Prototype Access and Instructions](https://github.com/jimcinbrisbane/DECO3500/wiki/Prototype-Access-and-Instructions)
 * [Problem and Solution](https://github.com/jimcinbrisbane/DECO3500/wiki/Problem-and-Solution)
