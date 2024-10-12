@@ -8,18 +8,24 @@ Based on Arduino sensors and the Unity engine, the system converts rowers' paddl
 
 ### Conference Poster & Promotional Material
 
-### [Ethical Consideration](https://github.com/jimcinbrisbane/DECO3500/wiki/Ethical-Consideration)
+### [Design Process Overview](https://github.com/jimcinbrisbane/DECO3500/wiki/Design-Process
+
+### Academic papers and secondary research, sources, insights
+
+### Primary user/Context research activities, data collection, analysis and Insights
+
+### Design process methods, activities and outcomes
 
 ### [Prototype Access and Instructions](https://github.com/jimcinbrisbane/DECO3500/wiki/Prototype-Access-and-Instructions)
 
-### [Problem and Solution](https://github.com/jimcinbrisbane/DECO3500/wiki/Problem-and-Solution)
-
-### [Design Process](https://github.com/jimcinbrisbane/DECO3500/wiki/Design-Process)
+### [Evaluations with users](https://github.com/jimcinbrisbane/DECO3500/wiki/Problem-and-Solution)
 
 ### [Team Contribution](https://github.com/jimcinbrisbane/DECO3500/wiki/Team-Contribution)
 
 ### [Stand-ups](https://github.com/jimcinbrisbane/DECO3500/wiki/Stand%E2%80%90ups)
 
 ### [Conclusion & Reflection](https://github.com/jimcinbrisbane/DECO3500/wiki/Conclusion-&-Reflection)
+
+### [Ethical Consideration](https://github.com/jimcinbrisbane/DECO3500/wiki/Ethical-Consideration)
 
 ### [Reference](https://github.com/jimcinbrisbane/DECO3500/wiki/Referenc)
