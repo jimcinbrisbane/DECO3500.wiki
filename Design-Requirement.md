@@ -22,15 +22,16 @@
 1. The system should connect to the python
 2. The system should send speed data to Python via coms
 ### Unity
-1. The system should show users space and nature scenario for users to row
+1. The system should show users space and nature scenarios for users to row
 2. The system should display the rower 
 3. The system should have appropriate animation to visualise the previous user session.
 4. The system should include rowers' rowing sounds.
 5. The system should have BGM that gets the rowers pumped up
 6. The system should allow users to see strokes of the virtual avatar visually
-7. The system should allow the user to visually see speed changes in the virtual avatar
+7. The system should allow the user to see speed changes in the virtual avatar visually
 ### Cox
 1. The system should have a range of audio to encourage rowers in different contexts based on their performance
 2. The system should keep time and pace
 3. The audios are context-triggered and time-bound triggered
+4. the system support manual triggers via button press
 
