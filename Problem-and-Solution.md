@@ -30,3 +30,5 @@ Although the final prototype failed to provide real-time technical action feedba
 The Virtual Helmsman solution pays special attention to the optimization of the group training atmosphere. By integrating music and visual feedback, the solution provides a more dynamic group training environment for team training, helping boaters improve their motivation for group training. The music and visual feedback not only enhance the individual experience but also enhance the sense of collaboration among team members, further compensating for the monotonous training experience of the rowing machine. 
  
 By enhancing the consideration of collective synchronization and collaboration, the virtual helmsman solution not only improves the training experience for individuals but also creates a more interactive and immersive collective experience for team rowing.
+
+（How to link with mobile??）
