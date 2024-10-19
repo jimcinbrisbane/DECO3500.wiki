@@ -6,55 +6,7 @@
 <img width="537" alt="image" src="https://github.com/user-attachments/assets/4cecb793-6a87-4077-bd42-09e0e7acc7f2">
 <img width="482" alt="image" src="https://github.com/user-attachments/assets/26dba551-69e1-441f-aabd-8bf040599d17">
 
-## Session 1
-<img width="425" alt="image" src="https://github.com/user-attachments/assets/8993cbe2-3f2b-4310-9428-c530dae31fd4">
-<img width="371" alt="image" src="https://github.com/user-attachments/assets/6376e5f2-bd2c-4785-89cf-162f2b503370">
-<img width="430" alt="image" src="https://github.com/user-attachments/assets/aa0ede56-507e-4b6d-b582-9e58779e2059">
-<img width="226" alt="image" src="https://github.com/user-attachments/assets/221362b4-dafe-475b-a470-60276afe504c">
-
-## Session 2
-**Semi-Structured Interviews:** 
-Interview - Related to the mobile framework
-Participants are interviewed to gather the user's subjective feelings about the system, particularly its intuitiveness, the effectiveness of the feedback mechanism, and the training experience. Covever's 'practicality of system use’ and other project heuristics that might need more exploration.
-Present audio Cox and Unity project
-Row together and observe if they are more in sync.
-![image](https://github.com/user-attachments/assets/5f9cc5bc-2c56-4d3a-9b96-6f635f9286fb)
-
-**Observational Testing** 
-Through direct observation of the user's operation, record their interaction with the system, observe their expressions, actions, and response speed to the feedback system, and identify possible interaction problems.
-**Bodystorming**
-Observe rowers on the river; if there is a cox, how will they "conduct" the rowing team?
-
-**Heuristic Evaluation: **
-Heuristics summarizes the ‘Project Heuristics’ to fit the session timeline.
-Heuristics:
-The application should be interesting enough to distract the user from boredom.
-Maps to project heuristics
-‘Rowing training realism’
-The user should feel like they are rowing with a group
-‘Collaborative training’
-‘Meaningful training benefit’
-‘Rowing training realism’
-Except for 'entertainment' elements, the experience should be reasonably realistic, i.e., reminiscent of a real rowing experience.
-‘Rowing training realism’
-‘Performance of virtual teammate’
-The experience should be intuitive for a rower. Inclusive of interactions with elements from simulation.
-‘Realism of simulated sporting events’
-‘Performance of virtual teammate’
-* Evaluation Outcomes
-
-* Primary user
-Toowong Rowing Club members can only train collaboratively if they are on the water. They need to train for synchronicity to compete. However, this is impossible due to the weather and the absence of team members. Through interviews and discussions in the workshop, they expressed their need and workarounds towards training in their gym sessions. We found that rowers are more inclined to train on the water because rowing on the water requires improving personal skills and, more importantly, close cooperation between team members. Currently, the indoor ergo machine has shortcomings in simulating team synchronisation, and the lack of real-time feedback makes it difficult for rowers to adjust technical movements, affecting their ability to train effectively.
-
-* Context research activities
-**Problem: **How can we use context-aware technology in the rowing club to enable an enjoyable/collaborative experience during the gym session? This can allow the Rowing Toowong Club Rowers to improve their coordination and techniques and make the gym sessions more enjoyable.
-**Technology:** Rowing teams can utilise technology to enhance their training experience together.
-**Accessibility ** Accessible to rowers at the Toowong Rowing Club
-**Function ** Enhance motivation and foster collaboration
-**Outcome** Site-specific, Tailored toward the rowing culture at this specific site
-
-* Data collection
-## Session 1
+## Session 0
 **Interview**
 The ideation activity begins with an n=1 interview with a rower at the rowing club conducted in the Toowong rowing club. 
 **The goals are**
@@ -121,4 +73,52 @@ Some people mentioned that music significantly influences them, thinking that th
 **7. Personalised feedback on fitness:**
 Participants want personalized, real-time feedback through virtual tools, such as adjusting feedback by detecting how often the paddler is paddling, to help them improve their technique in real-time.
 They also mention that in addition to digital feedback (such as time or distance), visual and auditory feedback (such as colour changes and music) can be more effective in maintaining focus and motivation while rowing.
+
+
+## Session 1
+<img width="425" alt="image" src="https://github.com/user-attachments/assets/8993cbe2-3f2b-4310-9428-c530dae31fd4">
+<img width="371" alt="image" src="https://github.com/user-attachments/assets/6376e5f2-bd2c-4785-89cf-162f2b503370">
+<img width="430" alt="image" src="https://github.com/user-attachments/assets/aa0ede56-507e-4b6d-b582-9e58779e2059">
+<img width="226" alt="image" src="https://github.com/user-attachments/assets/221362b4-dafe-475b-a470-60276afe504c">
+
+## Session 2
+**Semi-Structured Interviews:** 
+Interview - Related to the mobile framework
+Participants are interviewed to gather the user's subjective feelings about the system, particularly its intuitiveness, the effectiveness of the feedback mechanism, and the training experience. Covever's 'practicality of system use’ and other project heuristics that might need more exploration.
+Present audio Cox and Unity project
+Row together and observe if they are more in sync.
+![image](https://github.com/user-attachments/assets/5f9cc5bc-2c56-4d3a-9b96-6f635f9286fb)
+
+**Observational Testing** 
+Through direct observation of the user's operation, record their interaction with the system, observe their expressions, actions, and response speed to the feedback system, and identify possible interaction problems.
+**Bodystorming**
+Observe rowers on the river; if there is a cox, how will they "conduct" the rowing team?
+
+**Heuristic Evaluation: **
+Heuristics summarizes the ‘Project Heuristics’ to fit the session timeline.
+Heuristics:
+The application should be interesting enough to distract the user from boredom.
+Maps to project heuristics
+‘Rowing training realism’
+The user should feel like they are rowing with a group
+‘Collaborative training’
+‘Meaningful training benefit’
+‘Rowing training realism’
+Except for 'entertainment' elements, the experience should be reasonably realistic, i.e., reminiscent of a real rowing experience.
+‘Rowing training realism’
+‘Performance of virtual teammate’
+The experience should be intuitive for a rower. Inclusive of interactions with elements from simulation.
+‘Realism of simulated sporting events’
+‘Performance of virtual teammate’
+* Evaluation Outcomes
+
+* Primary user
+Toowong Rowing Club members can only train collaboratively if they are on the water. They need to train for synchronicity to compete. However, this is impossible due to the weather and the absence of team members. Through interviews and discussions in the workshop, they expressed their need and workarounds towards training in their gym sessions. We found that rowers are more inclined to train on the water because rowing on the water requires improving personal skills and, more importantly, close cooperation between team members. Currently, the indoor ergo machine has shortcomings in simulating team synchronisation, and the lack of real-time feedback makes it difficult for rowers to adjust technical movements, affecting their ability to train effectively.
+
+* Context research activities
+**Problem: **How can we use context-aware technology in the rowing club to enable an enjoyable/collaborative experience during the gym session? This can allow the Rowing Toowong Club Rowers to improve their coordination and techniques and make the gym sessions more enjoyable.
+**Technology:** Rowing teams can utilise technology to enhance their training experience together.
+**Accessibility ** Accessible to rowers at the Toowong Rowing Club
+**Function ** Enhance motivation and foster collaboration
+**Outcome** Site-specific, Tailored toward the rowing culture at this specific site
 
