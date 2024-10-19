@@ -17,6 +17,7 @@ Focusing on this issue helps with consolidating considerations of use motivation
 # Stand Up 1
 
 ## Feedback
+Make sure to revisit user testing, keep participants the same. Ensure that the project is covering 'Social & Mobile' concepts. What features can be included for social aspects? What about this is Mobile computing?
 
 ## Reflection & Response to Feedback
 
@@ -34,4 +35,27 @@ Another joy of rowing which is lost in the gym environment is the sensation of g
 
 Another 'Mobile' feature is the audio prompts form a cox, 'on the water' an instructor (cox) will follow a team and yell commands and encouragement. This can be simulated by our technological intervention via a context-aware program which monitors the performance of the rowers with respect to synchronization, pace, etc. If performance is dropping, synchronization is lost or if the rowers are performing well, the system can recognise this and give verbal prompts form a recording where required. This would assist the visualisation, as the rowers in the gym are expected to sync themselves with the virtual avatar, the cox commands will keep them focused as a team, as is the case in real life. These features overlap to satisfy both 'Social & Mobile', as this context-aware virtual cox and avatar will simulate the conditions which foster teamwork for the rowers.
 
+# Stand Up 2
 
+## Feedback
+
+Need to show more social more mobile features to make sense with the course requirements. Choose user testing that makes sense with teasing out social and mobile aspects for the course. Doing the user testing after the demo is fine for reporting purposes.
+
+
+![](https://github.com/jimcinbrisbane/DECO3500/blob/main/wiki_images/Stand%202.png)
+Figure 4 - Screen shot of design stand-up two post feedback.
+
+![](https://github.com/jimcinbrisbane/DECO3500/blob/main/wiki_images/Stand%202%20zoomed.png)
+Figure 5 - Project heuristics for user evaluation zoomed. 
+
+There is some overlap from the previous stand-up and the advice given in this stand-up, the team is making efforts to showcase the 'Social & Mobile' aspects of this project. However, thanks to the feedback from stan-up 2 the team is focusing it's next round of user evaluations on a heuristic evaluation that will test the prototype against heuristics that align with 'Social & Mobile' concepts. To achieve this the team revised a white paper pertaining to the design of mobile experiences with respect to developing a framework for 'collected interaction'. Essentially the users of our prototype will be participating in 'Collective interaction' i.e. working together in the same location via a technological intervention, therefore our heuristics will be based on the framework form Lundgren et al.
+
+Overall the heuristics intend to evaluate if the prototype tested by the studies experts (rowing enthusiasts & armature athletes) was firstly sufficient in simulating a typical rowing experience and secondly (but equally important) did this experience elicit benefits attributed to the aspects of 'Social & Mobile' computing.
+
+The final round of evaluation will also include observations and interviews with the rowers, the questions presented in Figure 1 have been developed with to ensure that user responses will inform upon 'Social & Mobile' aspects of the prototype, such that the research team can derive some measurement of impact on the proposed technological intervention within the rowing community with respect to 'Social & Mobile' computing.
+
+Unfortunately, to achieve consistency within data collection the team must wait until after the project presentation begore all the previous co-design participants become available. The team will have the data required prior to the final project deadline.
+
+Ref:
+
+Sus Lundgren, Joel E. Fischer, Stuart Reeves, and Olof Torgersson. 2015. Designing Mobile Experiences for Collocated Interaction. In Proceedings of the 18th ACM Conference on Computer Supported Cooperative Work & Social Computing (CSCW '15). Association for Computing Machinery, New York, NY, USA, 496–507. https://doi.org/10.1145/2675133.2675171
