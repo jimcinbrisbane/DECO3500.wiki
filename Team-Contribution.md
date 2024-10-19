@@ -34,6 +34,7 @@ Figure 6T - User Evaluation of proposed design, solution brief.
 Figure 7T - User evaluation of proposed design, user trial.
 
 ### Ethical Consideration
+I worked on this deliverable, I read the prescribed papers and authored th
 
 ### Stand-up content, responses to Feedback
 
