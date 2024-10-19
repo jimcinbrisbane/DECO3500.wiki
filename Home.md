@@ -8,9 +8,11 @@ Based on Arduino sensors and the Unity engine, the system converts rowers' paddl
 
 ### [Conference Poster & Promotional Material](https://github.com/jimcinbrisbane/DECO3500/wiki/Conference-Poster-&-Promotional-Material)
 
+### [Design Process Methods, Activities and Outcomes](https://github.com/jimcinbrisbane/DECO3500/wiki/Design-Process-Methods,-Activities-and-Outcomes)
+> * [Academic Papers and Secondary Research, Sources, Insights](https://github.com/jimcinbrisbane/DECO3500/wiki/Academic-papers-and-secondary-research,-sources,-insights)
+
 ### [Design Process Overview](https://github.com/jimcinbrisbane/DECO3500/wiki/Design-Process-Overview)
 
-### [Academic Papers and Secondary Research, Sources, Insights](https://github.com/jimcinbrisbane/DECO3500/wiki/Academic-papers-and-secondary-research,-sources,-insights)
 
 ### [Primary User/Context Research Activities, Data Collection, Analysis and Insights](https://github.com/jimcinbrisbane/DECO3500/wiki/Primary-user-Context-research-activities,-data-collection,-analysis-and-Insights)
 
