@@ -6,7 +6,7 @@ The virtual cox is designed to simulate the experience of boating on the water w
  
 Based on Arduino sensors and the Unity engine, the system converts rowers' paddle speed, rhythm, and team performance data into instant feedback. Through the real-time support of the virtual helmsman, even in the indoor rowing scene, rowers can still feel the group paddling experience similar to water rowing, thereby improving their training effect and cooperation ability.（will keep update）
 
-### Conference Poster & Promotional Material
+### [Conference Poster & Promotional Material](https://github.com/jimcinbrisbane/DECO3500/wiki/Conference-Poster-&-Promotional-Material)
 
 ### [Design Process Overview](https://github.com/jimcinbrisbane/DECO3500/wiki/Design-Process-Overview)
 
