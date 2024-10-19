@@ -53,6 +53,8 @@ The research program, which included user interviews and workshops, helped us fu
 Recovery: 
 12.1"Okay, we’ll ease off on the next 20 strokes."
 
+***
+
 ## Inspiration
 <img width="574" alt="image" src="https://github.com/user-attachments/assets/7e35fd30-52dc-46a7-bbbd-7565a5ca7fcc">
 Virtual coxs are designed to provide personalized feedback, enhance motivation, and bring the feeling of outdoor rowing into an indoor environment. The goal is to create an immersive and collaborative boating experience that makes gym training more engaging and effective, making boaters feel like they are rowing on water. It's both collective and social at the same time.
