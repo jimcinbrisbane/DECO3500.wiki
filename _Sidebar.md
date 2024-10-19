@@ -1,5 +1,4 @@
-* Conference Poster & Promotional Material
-* [Design Process Overview](https://github.com/jimcinbrisbane/DECO3500/wiki/Design-Process-Overview)
+* [Conference Poster & Promotional Material](https://github.com/jimcinbrisbane/DECO3500/wiki/Design-Process-Overview)
 * [Academic Papers and Secondary Research, Sources, Insights](https://github.com/jimcinbrisbane/DECO3500/wiki/Academic-papers-and-secondary-research,-sources,-insights)
 * [Primary User/Context Research Activities, Data Collection, Analysis and Insights](https://github.com/jimcinbrisbane/DECO3500/wiki/Primary-user-Context-research-activities,-data-collection,-analysis-and-Insights)
 * [Problem and Solution](https://github.com/jimcinbrisbane/DECO3500/wiki/Problem-and-Solution)
