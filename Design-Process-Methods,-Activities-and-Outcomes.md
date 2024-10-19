@@ -66,7 +66,8 @@ Users will receive real-time commands, synchronous prompts and motivational feed
 **Teamwork: **
 A virtual coxswain coordinates the efforts of multiple rowers, making sure they paddle in sync on the rowing machine, just as they would on a real boat.
 Rowing machine data display: （Show after training）(Not Sure until)
-Users can view important performance data, such as stroke frequency, distance and synchronization status, through the display and improve it with feedback from the virtual helmsman
+Users can view important performance data, such as stroke frequency, distance and synchronization status, through the display and improve it with feedback from the virtual coxswain
+
 ## Interaction Storyboards
 <img width="646" alt="image" src="https://github.com/user-attachments/assets/a3badbb5-e841-400f-8500-75c2c550d871">
 <img width="670" alt="image" src="https://github.com/user-attachments/assets/bcd11c4e-adad-4254-b0f3-9011e7ddca73">
