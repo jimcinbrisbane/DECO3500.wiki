@@ -1,6 +1,11 @@
 * Evidence of Genuine User Involvement
 
 * Methods Used
+## Session 0
+<img width="341" alt="image" src="https://github.com/user-attachments/assets/93fa714b-d1eb-4cbb-9d6b-7bb02d8b458d">
+<img width="537" alt="image" src="https://github.com/user-attachments/assets/4cecb793-6a87-4077-bd42-09e0e7acc7f2">
+<img width="482" alt="image" src="https://github.com/user-attachments/assets/26dba551-69e1-441f-aabd-8bf040599d17">
+
 ## Session 1
 <img width="425" alt="image" src="https://github.com/user-attachments/assets/8993cbe2-3f2b-4310-9428-c530dae31fd4">
 <img width="371" alt="image" src="https://github.com/user-attachments/assets/6376e5f2-bd2c-4785-89cf-162f2b503370">
