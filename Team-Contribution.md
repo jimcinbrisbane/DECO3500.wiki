@@ -1,7 +1,7 @@
 # Individual Contributions
 
 
-## Thomas Elliott
+## Thomas C Elliott
 
 ### Project direction 
 The core idea of the project, summarized as 'motivating fitness via technology', was derived our (Teresa and I) 'Design Implications and Opportunities' combined assessment. I lead discussions about our original project idea prior to week 6 feedback. The week 6 feedback required a narrowed focus on the sport of rowing, at which point I settled into more of a support role within the team. 
@@ -19,7 +19,19 @@ Figure 2T - Data which drives row animation speed for user synchronization.
 Figure 3T - Code which cleans raw data and transforms the data into a meaningful visualisation.
 
 ### Co-Design Workshop and User Evaluation
-I assisted other team members in the development and facilitation of user evaluation activities. 
+I assisted other team members in the development and facilitation of user evaluation activities. Post co-design workshop I helped analyse the data and ruled out some potential directions (such as development of VR experience). Prior to the User evaluation of the prototype solution, myself and Jim worked on some heuristics that could be applied to a heuristic evaluation, I also developed the testing protocol. Co-design workshop and user evaluation session participants was accessed through Mitch.
+
+![](https://github.com/jimcinbrisbane/DECO3500/blob/main/wiki_images/co-design%20workshop.png)
+Figure 4T - Co-design workshop, observations. 
+
+![](https://github.com/jimcinbrisbane/DECO3500/blob/main/wiki_images/co-design%20workshop%202.png)
+Figure 5T - Co-design workshop, ideation activity.
+
+![](https://github.com/jimcinbrisbane/DECO3500/blob/main/wiki_images/userEval2.png)
+Figure 6T - User Evaluation of proposed design, solution brief.
+
+![](https://github.com/jimcinbrisbane/DECO3500/blob/main/wiki_images/UserEval.png)
+Figure 7T - User evaluation of proposed design, user trial.
 
 ### Ethical Consideration
 
