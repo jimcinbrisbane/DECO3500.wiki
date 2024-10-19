@@ -1,7 +1,9 @@
 ## Academic Papers
-Studies have shown that integrating social platforms into fitness apps fosters a sense of community that drives users' commitment to long-term fitness goals. Athletes who share their results on social platforms tend to show higher motivation because positive reinforcement from peers creates a cycle of support and encouragement. These studies highlight that user motivation is often influenced by external validation, which makes social networks a key tool for promoting long-term engagement. 
+The research provides a basis for understanding how technological advances affect user motivation and performance in sports training. A growing body of literature highlights the role of social networks and mobile technologies in increasing user engagement through feedback loops and collaborative environments. 
  
-Similarly, academic research on mobile health technology has shown that real-time feedback provided through smartphones and wearables can immediately adjust the technology and track progress, resulting in significantly improved user performance. These technologies create a personalized training environment that ADAPTS to the needs of the user, making it an essential part of modern sports training programs.
+For example, studies have shown that integrating social platforms into fitness apps fosters a sense of community that drives users' commitment to long-term fitness goals. Athletes who share their results on social platforms tend to show higher motivation because positive reinforcement from peers creates a cycle of support and encouragement. These studies show that external validation frequently affects user motivation, which makes social networks a crucial tool for fostering long-term engagement.
+ 
+Similarly, studies on mobile health technology have shown that real-time feedback provided through smartphones and wearables can immediately adjust the technology and track progress, resulting in significantly improved user performance. These technologies create a personalized training environment that ADAPTS to the needs of the user, making it an essential part of modern sports training programs.
 
 ## Secondary research
 
