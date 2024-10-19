@@ -53,24 +53,25 @@ The research program, which included user interviews and workshops, helped us fu
 Recovery: 
 12.1"Okay, we’ll ease off on the next 20 strokes."
 
-# Inspiration
+## Inspiration
 <img width="574" alt="image" src="https://github.com/user-attachments/assets/7e35fd30-52dc-46a7-bbbd-7565a5ca7fcc">
 Virtual coxs are designed to provide personalized feedback, enhance motivation, and bring the feeling of outdoor rowing into an indoor environment. The goal is to create an immersive and collaborative boating experience that makes gym training more engaging and effective, making boaters feel like they are rowing on water. It's both collective and social at the same time.
 Scene simulation shows: 
 When training, the screen will show different boating scenes, such as a calm lake, a fast-flowing river, a night under the stars, and even the coastline at sunrise. These realistic visual effects enhance the user's immersion, making them feel as if they are actually rowing in these environments.
 Real-time interaction with the virtual helmsman: 
 Users will receive real-time commands, synchronous prompts and motivational feedback from the virtual coxswain as if they were rowing with the natural helmsman on the boat.
-Teamwork: 
+
+**Teamwork: **
 A virtual coxswain coordinates the efforts of multiple rowers, making sure they paddle in sync on the rowing machine, just as they would on a real boat.
 Rowing machine data display: （Show after training）(Not Sure until)
 Users can view important performance data, such as stroke frequency, distance and synchronization status, through the display and improve it with feedback from the virtual helmsman
-# Interaction Storyboards
+## Interaction Storyboards
 <img width="646" alt="image" src="https://github.com/user-attachments/assets/a3badbb5-e841-400f-8500-75c2c550d871">
 <img width="670" alt="image" src="https://github.com/user-attachments/assets/bcd11c4e-adad-4254-b0f3-9011e7ddca73">
 <img width="259" alt="image" src="https://github.com/user-attachments/assets/69005840-f79a-461d-9a50-a7b84e6fbb8f">
 
 
-# UX goals
+## UX goals
 1. Create a context-aware Cox and immersive environment that facilitates the collaborative rowing experience. The environment and the Cox should adapt to both rowers in real-time, ensuring social presence and motivation beyond using a mobile app, a personal V.R. game, or reading numbers from the rowing machine. The collective user's rowing speed triggers situational cues to ensure an adaptive and responsive experience. The Cox should dynamically add feedback based on the rower's speed, pace, and surroundings.
 
 2. Reduce cognitive overload by removing the effort required to read and process their performance data, allowing rowers to focus on the training, the pace, the flow, and teammates. Present important information using audio cues and ambient visualizations instead of charts, text, and numbers on the screen. Remove distracting visualizations that require excessive attention and complex interpretation.
