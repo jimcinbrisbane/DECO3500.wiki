@@ -46,21 +46,33 @@ The interviewee mentions the importance of synchronisation in rowing. When the r
 
 **1. Movement and ethical discussion:**
 Participants discussed ethical issues in sports, particularly in the UK, where ethical reviews involving animal and human research have become increasingly complex and time-consuming. This has led to plodding progress on some projects, which can even take years to complete.
+***
+
 **2. Rowing and fitness habits:**
 Participants shared their experiences of rowing in the gym and on the water, exploring the differences between training alone and rowing as a team. Someone mentioned that team synchronization is critical when rowing, especially in an eight-person boat. Out of sync can cause the boat to rock from side to side, affecting the overall experience.
 When asked if they preferred rowing on the water, most participants said that if given the opportunity, they would prefer to row on the water over training on a rowing machine.
+***
+
 **3. Feedback on rowing techniques:**
 Participants mentioned the need to maintain correct technique throughout rowing, but the lack of real-time feedback when training on the rowing machine makes it more difficult to maintain consistent technical movements.
 They also pointed out that while the motion of the rowing machine can partially simulate the technical requirements of boating on water, the overall experience is still different due to different posture and feedback mechanisms.
+***
+
 ****4. Challenges of synchronization and collaboration:****
 How to improve the synchronicity in team rowing by technical means is discussed. One idea is to use virtual assistants, such as virtual cox, to provide instant feedback to help boaters maintain a consistent rhythm.
 Participants mentioned that a sense of synchronicity and teamwork is essential when rowing, especially in multi-person boats, and the sense of synchronicity in rowing machine training is lacking.
+***
+
 ****5. Ideas for the virtual coxswain and interactive design:****
 The discussion involved introducing the concept of a virtual Cox to help boaters maintain rhythm and technical correctness while training. Participants suggested different forms of interaction, such as interacting with the virtual helmsman via mobile phones, smartwatches or displays.
 It has been suggested that positive feedback be provided through music, colour, etc., such as yellow for good synchronization and red for improvement.
+***
+
 **6. Influence of fitness environment:**
 The gym environment is considered to be an important factor affecting the exercise experience. Participants said that good equipment and atmosphere (such as a clean environment and suitable music) helped increase motivation to exercise.
 Some people mentioned that music significantly influences them, thinking that the right music can improve the excitement of training and increase the enjoyment of exercise.
+***
+
 **7. Personalised feedback on fitness:**
 Participants want personalized, real-time feedback through virtual tools, such as adjusting feedback by detecting how often the paddler is paddling, to help them improve their technique in real-time.
 They also mention that in addition to digital feedback (such as time or distance), visual and auditory feedback (such as colour changes and music) can be more effective in maintaining focus and motivation while rowing.
