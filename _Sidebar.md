@@ -2,7 +2,7 @@
 * [Prototype Access and Instructions](https://github.com/jimcinbrisbane/DECO3500/wiki/Prototype-Access-and-Instructions)
 * [Summary: Problem Space and Solution](https://github.com/jimcinbrisbane/DECO3500/wiki/Problem-and-Solution)
 * [Design Process Methods, Activities and Outcomes](https://github.com/jimcinbrisbane/DECO3500/wiki/Design-Process-Methods,-Activities-and-Outcomes)
-* * [Academic Papers and Secondary Research, Sources, Insights](https://github.com/jimcinbrisbane/DECO3500/wiki/Academic-papers-and-secondary-research,-sources,-insights)
+ * [Academic Papers and Secondary Research, Sources, Insights](https://github.com/jimcinbrisbane/DECO3500/wiki/Academic-papers-and-secondary-research,-sources,-insights)
 * [Primary User/Context Research Activities, Data Collection, Analysis and Insights](https://github.com/jimcinbrisbane/DECO3500/wiki/Primary-user-Context-research-activities,-data-collection,-analysis-and-Insights)
 * [Design Requirements](https://github.com/jimcinbrisbane/DECO3500/wiki/Design-Requirement)
 * [Ethical Consideration](https://github.com/jimcinbrisbane/DECO3500/wiki/Ethical-Consideration)
