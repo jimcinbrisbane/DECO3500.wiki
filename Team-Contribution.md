@@ -19,7 +19,7 @@ Figure 2T - Data which drives row animation speed for user synchronization.
 Figure 3T - Code which cleans raw data and transforms the data into a meaningful visualisation.
 
 ### Co-Design Workshop and User Evaluation
-I assisted other team members in the development and facilitation of user evaluation activities. Post co-design workshop I helped analyse the data and ruled out some potential directions (such as development of VR experience). Prior to the User evaluation of the prototype solution, myself and Jim worked on some heuristics that could be applied to a heuristic evaluation, I also developed the testing protocol. Co-design workshop and user evaluation session participants was accessed through Mitch.
+I assisted other team members in the development and facilitation of user evaluation activities. Post co-design workshop I helped analyse the data and ruled out some potential directions (such as development of VR experience). Prior to the User evaluation of the prototype solution, myself and Jim worked on some heuristics that could be applied to a heuristic evaluation, I also developed the testing protocol [here](https://docs.google.com/document/d/1PH-_g-hpzSqxDa_KsflNDaCGMxCjlXs7FOEp7IOrQOA/edit?tab=t.0). Co-design workshop and user evaluation session participants was accessed through Mitch.
 
 ![](https://github.com/jimcinbrisbane/DECO3500/blob/main/wiki_images/co-design%20workshop.png)
 Figure 4T - Co-design workshop, observations. 
