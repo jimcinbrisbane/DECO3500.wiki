@@ -36,11 +36,14 @@ Figure 7T - User evaluation of proposed design, user trial.
 ### Ethical Consideration
 I worked on this deliverable, I read the prescribed papers, reflected on ethics, proposed the additional activity of a 'Moral Value Map' and coordinated the activity within a studio. I provided the written content in the 'Ethical Considerations' chapter.
 
+![](https://github.com/jimcinbrisbane/DECO3500/blob/main/wiki_images/Moral%20Map.png)
+Figure 8T - Additional ethics activity, team also completed the 'ethical disclaimer' exercise.
+
 ### Stand-up content, responses to Feedback.
 I worked on this deliverable and in doing so I was able to assist team responses to stand-up feedback. Much of the content provided was originally collected form Teresa and Jim. I compiled this information and formulated written responses in the wiki. My most impactful contribution under this task was helping to formulate heuristics and relating other project task back to 'Mobile and Social' relation.
 
 ![](https://github.com/jimcinbrisbane/DECO3500/blob/main/wiki_images/Stand%202%20zoomed.png)
-Figure 8T
+Figure 9T - Development of heuristics.
 
 ## Nemo 
 - Nill Contribution. Never found.
