@@ -6,9 +6,12 @@ For example, studies have shown that integrating social platforms into fitness a
 Similarly, studies on mobile health technology have shown that real-time feedback provided through smartphones and wearables can immediately adjust the technology and track progress, resulting in significantly improved user performance. These technologies create a personalized training environment that ADAPTS to the needs of the user, making it an essential part of modern sports training programs.
 
 ## Secondary research
-
+In the Secondary study, the team found that mobile technology and social platforms play an important role in motivating users to participate in sports and increasing their motivation to exercise. Research has shown that real-time feedback from users via mobile devices can significantly improve their technical actions and improve team collaboration. Compared to VR, mobile devices can not only avoid user discomfort but also provide real-time data and personalized recommendations more easily. 
+ 
+In addition, social networks also play an important role in promoting teamwork. Through the social platform, users can share their training progress with teammates, participate in competitions, and get more motivation through team interaction. Combined with the design framework of Lundgren et al., we can further clarify that by designing a training system based on mobile technology and social feedback, we can achieve efficient information distribution and real-time synchronous feedback, ensure that each team member gets targeted feedback during training, and promote the coordination and progress of the whole team.
 
 * Sources
+
 
 * Insight
 
