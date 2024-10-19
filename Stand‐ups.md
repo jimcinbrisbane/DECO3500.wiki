@@ -14,4 +14,24 @@ The project is now concentrated on improving social and mobile aspects for techn
 
 Focusing on this issue helps with consolidating considerations of use motivations as this is an issue throughout the rowing community but also gives the researchers of this study a reason as to why some rowers lose motivation, particularly if rowing 'on the water' is impossible for long durations. In sum, this team has satisfied the feedback given by choosing a sport to focus on and has since narrowed scope to include opportunities for social and mobile technology intervention.
 
+# Stand Up 1
+
+## Feedback
+
+## Reflection & Response to Feedback
+
+![](https://github.com/jimcinbrisbane/DECO3500/blob/main/wiki_images/stand%201.png)
+Figure 2 - Screen shot of design stand-up one post feedback.
+
+![](https://github.com/jimcinbrisbane/DECO3500/blob/main/wiki_images/Stand-1%20zoomed.png)
+Figure 3 - Action items and justifications zoomed in
+
+In response to further testing the team has organized to meet with the same participants for a follow-up interview / workshop to test the feasibility for the proposed intervention. At this stage the team is organizing another meeting with the participants of the previous co-design workshop such that the team can follow up on the feasibility of the proposed prototype intervention. This follow-up session will include another round of interview questions and heuristic evaluations.
+
+Given the feedback the team has since become conscious of stating the 'Social & Mobile' features of the project more explicitly. Since the interview and co-design phase of the project, the team has compiled a list of features that will be focused on to achieve the project goals. Rowing is a social sport, but training on a stationary rowing machine in a traditional gym environment is not, hence all benefits of rowing with a team is lost. Such benefits includes allowance of synchronization, when 'on the water' synchronization of rowing strokes is important to our user group, therefore our technological intervention must include this feature to satisfy the needs of the user and cover 'Social' aspects of this course.
+
+Another joy of rowing which is lost in the gym environment is the sensation of gliding along the water, the rowers seem to dread training on the static rowing machine as it is boring. This teams solution to this problem was to leverage the use of current technology such as monitors and sound systems to provide a transient experience which is context-aware to keep rowers engaged. Rowing is not a transient experience as the sport requires a lot of logistics with respect to cleaning, storage, and man-power, hence why outdoor rowing is not always possible. However the technology available in the gym can provide transient experience as rowers may start or quit the training at anytime, this supports the 'Mobile' features of this project. This will be achieved by providing a visualisation which the rower can follow, this visualisation will have an avatar which is rowing at the pre-recorded cadence of a team member who completed the same training session earlier. The environment of the visualisation can vary depending on the users preference. From the user feedback rowers asked for realistic environments but also expressed interest in unusual settings, like space.
+
+Another 'Mobile' feature is the audio prompts form a cox, 'on the water' an instructor (cox) will follow a team and yell commands and encouragement. This can be simulated by our technological intervention via a context-aware program which monitors the performance of the rowers with respect to synchronization, pace, etc. If performance is dropping, synchronization is lost or if the rowers are performing well, the system can recognise this and give verbal prompts form a recording where required. This would assist the visualisation, as the rowers in the gym are expected to sync themselves with the virtual avatar, the cox commands will keep them focused as a team, as is the case in real life. These features overlap to satisfy both 'Social & Mobile', as this context-aware virtual cox and avatar will simulate the conditions which foster teamwork for the rowers.
+
 
