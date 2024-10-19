@@ -8,5 +8,3 @@
 * [Ethical Consideration](https://github.com/jimcinbrisbane/DECO3500/wiki/Ethical-Consideration)
 * [Response to Feedback: Stand-ups](https://github.com/jimcinbrisbane/DECO3500/wiki/Stand%E2%80%90ups)
 * [Team Contribution](https://github.com/jimcinbrisbane/DECO3500/wiki/Team-Contribution)
-* [Conclusion & Reflection](https://github.com/jimcinbrisbane/DECO3500/wiki/Conclusion-&-Reflection)
-* [Reference](https://github.com/jimcinbrisbane/DECO3500/wiki/Reference)
