@@ -4,7 +4,6 @@ Toowong Rowing Club rowers struggle to work as a team when they are not training
  
 Water rowing requires good individual skills and, above all, teamwork is crucial. However, indoor rowing machines have shortcomings in simulating team synchronicity and lack a real-time feedback mechanism, which makes it difficult for rowers to adjust their movements during training, affecting their ability to train effectively.
 
-***
 
 ## Solution
 To address these issues, we designed the Virtual Cox solution, which aims to enhance boating synchronicity and provide technical feedback through social interaction and mobile technology. Our design is designed to provide the Toowong Rowing Club rowers with context-aware coxtillers and interactive virtual scenarios that effectively combine social and mobile technologies to provide real-time technical feedback and improve team synchronisation. Virtual coxswingers guide individual paddlers to more precise synchronization, while interactive virtual scenarios can simulate the teamwork experience of boating on water. 
