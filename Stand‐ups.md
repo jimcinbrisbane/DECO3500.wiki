@@ -5,9 +5,10 @@
 
 ## Reflection & Response to Feedback
 
+![](https://github.com/jimcinbrisbane/DECO3500/blob/main/wiki_images/Pre-stand.png)
 Figure 1
 
-As made apparent in the feedback from the week 6 proposal slides, the main issue facing the project was the breath. In being to broad with our choice of topic it was difficult to continue with a project that could address fitness motivation issues effectively. Therefore in response to the feedback the team decided to narrow the project scope to just one sport. This allowed the team to make more concise definitions of the use of technology to improve motivation for a specific user group.
+As made apparent in the feedback from the week 6 proposal slides, the main issue facing the project was the breath. In being to broad with our choice of topic it was difficult to continue with a project that could address fitness motivation issues effectively. Therefore in response to the feedback the team decided to narrow the project scope to just one sport. This allowed the team to make more concise definitions of the use of technology to improve motivation for a specific user group. See figure 1.
 
 The project is now concentrated on improving social and mobile aspects for technological interventions to improve motivation for rowers when they cannot exercise 'on the water' i.e. when they become reliant on static indoor exercise. This is problematic for rowers, as discovered in an interview and a co-design workshop. When indoors and relying on the use of static rowing machines, rowers become board and feel less motivated because they are not getting the same benefits of rowing as a team 'on the water'.
 
