@@ -10,28 +10,11 @@ Based on Arduino sensors and the Unity engine, the system converts rowers' paddl
 
 ### [Design Process Methods, Activities and Outcomes](https://github.com/jimcinbrisbane/DECO3500/wiki/Design-Process-Methods,-Activities-and-Outcomes)
 > * [Academic Papers and Secondary Research, Sources, Insights](https://github.com/jimcinbrisbane/DECO3500/wiki/Academic-papers-and-secondary-research,-sources,-insights)
-
-### [Design Process Overview](https://github.com/jimcinbrisbane/DECO3500/wiki/Design-Process-Overview)
-
-
-### [Primary User/Context Research Activities, Data Collection, Analysis and Insights](https://github.com/jimcinbrisbane/DECO3500/wiki/Primary-user-Context-research-activities,-data-collection,-analysis-and-Insights)
-
-### [Problem and Solution](https://github.com/jimcinbrisbane/DECO3500/wiki/Problem-and-Solution)
-
-### [Design Requirements](https://github.com/jimcinbrisbane/DECO3500/wiki/Design-Requirement)
-
-### [Design Process Methods, Activities and Outcomes](https://github.com/jimcinbrisbane/DECO3500/wiki/Design-Process-Methods,-Activities-and-Outcomes)
-
-### [Prototype Access and Instructions](https://github.com/jimcinbrisbane/DECO3500/wiki/Prototype-Access-and-Instructions)
-
-### [Evaluation with Users](https://github.com/jimcinbrisbane/DECO3500/wiki/Problem-and-Solution)
+> * [Primary User/Context Research Activities, Data Collection, Analysis and Insights](https://github.com/jimcinbrisbane/DECO3500/wiki/Primary-user-Context-research-activities,-data-collection,-analysis-and-Insights)
+> * [Design Requirements](https://github.com/jimcinbrisbane/DECO3500/wiki/Design-Requirement)
+> * [Ethical Consideration](https://github.com/jimcinbrisbane/DECO3500/wiki/Ethical-Consideration)
+> * [Response to Feedback: Stand-ups](https://github.com/jimcinbrisbane/DECO3500/wiki/Stand%E2%80%90ups)
 
 ### [Team Contribution](https://github.com/jimcinbrisbane/DECO3500/wiki/Team-Contribution)
-
-### [Stand-ups](https://github.com/jimcinbrisbane/DECO3500/wiki/Stand%E2%80%90ups)
-
-### [Conclusion & Reflection](https://github.com/jimcinbrisbane/DECO3500/wiki/Conclusion-&-Reflection)
-
-### [Ethical Consideration](https://github.com/jimcinbrisbane/DECO3500/wiki/Ethical-Consideration)
 
 ### [Reference](https://github.com/jimcinbrisbane/DECO3500/wiki/Referenc)
