@@ -19,8 +19,9 @@ The research program, which included user interviews and workshops, helped us fu
 
 3. Shift from instructional feedback and visualization of performance metrics and focus on shared experiences among rowers. Promote relatedness in motivation, "in the same boat together." Incorporate audio feedback like drum beat/ BGM to match the rowing pace and create synchronization cues to improve rhythm. Create visual elements that drastically respond to the user's synchronization and speed to enhance the sense of movement in the virtual environment to deepen engagement and immersion.
 
-*Process
-*Method Use
+# Process
+# Method Use
+## Session 1
 **Interview**
 The ideation activity begins with an n=1 interview with a rower at the rowing club conducted in the Toowong rowing club. 
 **The goals are**
@@ -28,7 +29,7 @@ The ideation activity begins with an n=1 interview with a rower at the rowing cl
 2. Explore what motivates interviewees to exercise
 3.What are the exercise habits(individual/collective) of the interviewees/others(from interviewees' observation)
 **Question samples**
-1. It seems like rowers use both rowing machines and rowing on an actual boat; when do you prefer one? Does your routine look a lot different when using them? Is your goal very different from rowing on a device to rowing along the river?
+1. It seems like rowers use both rowing machines and rowing on an actual boat; when do you prefer one? Does your routine look a lot different when using them? Is your goal different from rowing on a device to rowing along the river?
 2. Do you always row with other people? What does that look like, and how do you coordinate rowing with others? Do you always get to row with people you like?
 3. Are there any problems regarding coordinating rowing times within your crew? Are there any frustrating scenarios when you are training or competing? Can it be better?
 4. Describe your crew and a general day while training.
@@ -43,9 +44,35 @@ Define Scope and Problem space
 Define requirements regarding collaborative Erg
 Define requirements regarding virtual cox 
 
-Final
-Present audio Cox and Unity project
-Row together and observe if they are more in sync
+## Session 2
+**Semi-Structured Interviews:** 
 Interview - Related to the mobile framework
+Participants are interviewed to gather the user's subjective feelings about the system, particularly its intuitiveness, the effectiveness of the feedback mechanism, and the training experience. Covever's 'practicality of system use’ and other project heuristics that might need more exploration.
+Present audio Cox and Unity project
+Row together and observe if they are more in sync.
 ![image](https://github.com/user-attachments/assets/5f9cc5bc-2c56-4d3a-9b96-6f635f9286fb)
-Bodystorming & Observation—Observe Rowers with comments made by the participant, observe moment, flow, and timeline, and if there's a cox, how will they "conduct" the rowing team?
+
+**Observational Testing** 
+Through direct observation of the user's operation, record their interaction with the system, observe their expressions, actions, and response speed to the feedback system, and identify possible interaction problems.
+**Bodystorming**
+Observe rowers on the river; if there is a cox, how will they "conduct" the rowing team?
+
+**Heuristic Evaluation: **
+Heuristics summarizes the ‘Project Heuristics’ to fit the session timeline.
+Heuristics:
+The application should be interesting enough to distract the user from boredom.
+Maps to project heuristics
+‘Rowing training realism’
+The user should feel like they are rowing with a group
+‘Collaborative training’
+‘Meaningful training benefit’
+‘Rowing training realism’
+Except for 'entertainment' elements, the experience should be reasonably realistic, i.e., reminiscent of a real rowing experience.
+‘Rowing training realism’
+‘Performance of virtual teammate’
+The experience should be intuitive for a rower. Inclusive of interactions with elements from simulation.
+‘Realism of simulated sporting events’
+‘Performance of virtual teammate’
+
+
+
