@@ -5,8 +5,16 @@
 <img width="341" alt="image" src="https://github.com/user-attachments/assets/93fa714b-d1eb-4cbb-9d6b-7bb02d8b458d">
 <img width="537" alt="image" src="https://github.com/user-attachments/assets/4cecb793-6a87-4077-bd42-09e0e7acc7f2">
 <img width="482" alt="image" src="https://github.com/user-attachments/assets/26dba551-69e1-441f-aabd-8bf040599d17">
+* Primary user
+Toowong Rowing Club members can only train collaboratively if they are on the water. They need to train for synchronicity to compete. However, this is impossible due to the weather and the absence of team members. Through interviews and discussions in the workshop, they expressed their need and workarounds towards training in their gym sessions. We found that rowers are more inclined to train on the water because rowing on the water requires improving personal skills and, more importantly, close cooperation between team members. Currently, the indoor ergo machine has shortcomings in simulating team synchronisation, and the lack of real-time feedback makes it difficult for rowers to adjust technical movements, affecting their ability to train effectively.
 
-## Session 0
+* Context research activities
+**Problem: **How can we use context-aware technology in the rowing club to enable an enjoyable/collaborative experience during the gym session? This can allow the Rowing Toowong Club Rowers to improve their coordination and techniques and make the gym sessions more enjoyable.
+**Technology:** Rowing teams can utilise technology to enhance their training experience together.
+**Accessibility ** Accessible to rowers at the Toowong Rowing Club
+**Function ** Enhance motivation and foster collaboration
+**Outcome** Site-specific, Tailored toward the rowing culture at this specific site
+
 **Interview**
 The ideation activity begins with an n=1 interview with a rower at the rowing club conducted in the Toowong rowing club. 
 **The goals are**
@@ -110,15 +118,5 @@ Except for 'entertainment' elements, the experience should be reasonably realist
 The experience should be intuitive for a rower. Inclusive of interactions with elements from simulation.
 ‘Realism of simulated sporting events’
 ‘Performance of virtual teammate’
-* Evaluation Outcomes
 
-* Primary user
-Toowong Rowing Club members can only train collaboratively if they are on the water. They need to train for synchronicity to compete. However, this is impossible due to the weather and the absence of team members. Through interviews and discussions in the workshop, they expressed their need and workarounds towards training in their gym sessions. We found that rowers are more inclined to train on the water because rowing on the water requires improving personal skills and, more importantly, close cooperation between team members. Currently, the indoor ergo machine has shortcomings in simulating team synchronisation, and the lack of real-time feedback makes it difficult for rowers to adjust technical movements, affecting their ability to train effectively.
-
-* Context research activities
-**Problem: **How can we use context-aware technology in the rowing club to enable an enjoyable/collaborative experience during the gym session? This can allow the Rowing Toowong Club Rowers to improve their coordination and techniques and make the gym sessions more enjoyable.
-**Technology:** Rowing teams can utilise technology to enhance their training experience together.
-**Accessibility ** Accessible to rowers at the Toowong Rowing Club
-**Function ** Enhance motivation and foster collaboration
-**Outcome** Site-specific, Tailored toward the rowing culture at this specific site
 
