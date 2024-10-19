@@ -1,7 +1,7 @@
 ## Ideation Notes
 At the beginning of our project, we laid the foundation for the design proposal through an extensive literature review. The literature review focused on how social and mobile technologies can motivate exercise and physical activity. We examine social networks, wearables, and gamification elements in fitness apps and how these technologies can help users maintain long-term fitness motivation. 
  
-Through literature analysis, we identified some key design implications, such as cross-cultural differences in social network interactions and the need for technology personalization. Based on these insights, we gradually determined the direction of the research. We began to design research programs to better understand the needs and challenges of the target users in the actual training. 
+We identified vital design implications through literature analysis, such as cross-cultural differences in social network interactions and the need for technology personalization. Based on these insights, we gradually determined the direction of the research. We began to design research programs to better understand the needs and challenges of the target users in the actual training. 
  
 The research program, which included user interviews and workshops, helped us further identify design needs and improvements. From these initial studies, we adopted a virtual coxswain system that combined sound feedback and projection technology to enhance the team's synchronization and training experience.
 ![Ideation Notes](https://github.com/jimcinbrisbane/DECO3500/blob/main/img_wiki_page/Brainstorming%20Notes.jpg)
@@ -14,13 +14,13 @@ The research program, which included user interviews and workshops, helped us fu
 1.1"Slow down, keep it steady!" above 50 for 3
 1.2"Maintain your momentum"  above 50 for 3
 1.3."Great pace! Keep it steady"  above 50 for 3
-1.4"You're dropping! You need to pick it up to maintain that rhythm!"  under 30 for 10
+1.4"You're dropping! You need to pick it up to maintain that rhythm!" 
 **2. Power **
 2.1"Great power, Keep pushing."  “30-50 for 3”
 2.2"Drive harder with each stroke!" “under 30 for 3”
 2.3"Keep pushing, keep that energy up, maximum efficiency!" “under 30 for 3”
-2.4"Your power's dropping, engage your legs, I need you to do a stronger pull." “under 30 for 3”
-**3 Stroke Length: “above 50 for 3”**
+2.4"Your power's dropping; engage your legs; I need you to do a stronger pull."
+**3 Stroke Length: **
 3.1"Reach all the way forward to get the most out of each pull."
 3.2"Your strokes are getting shorter; extend and drive through the legs."
 **Split Time **
@@ -31,19 +31,19 @@ The research program, which included user interviews and workshops, helped us fu
 5.1"Keep your back straight and drive through your legs."
 5.2"Engage your core, and let your arms finish the stroke."
 **Motivation: **
-6.1"You're halfway through! Keep pushing; you're doing great!" (over 30 seconds))
-6.2"Final stretch—let's power through!" (over 1 minute)
+6.1"You're halfway through! Keep pushing; you're doing great!" 
+6.2"Final stretch—let's power through!"
 **Heart Rate (if integrated with a heart rate monitor):**
 7.1"Keep it up" “Above 30 for 10”
-7.2"ease up, you're going too fast." “Above 50 for 10”
-7.3 You’re doing well! Keep this pace." “Consistent over 10”
-7.4"Ease off, Back it down." “Above 50 for 15”
+7.2"ease up, you're going too fast."
+7.3 You’re doing well! Keep this pace." 
+7.4"Ease off, Back it down."
 **Distance Covered:**
-8.1"You're halfway through—stay strong and focus on consistent strokes." (over 30 seconds)
-8.2" Last 200 meters! Power through! Keep Going" (over 1 minute)
-**Stroke Length: “Under 30 for 10”**
-9.1"You’re shortening your stroke; I need you to reach all the way forward and drive with your legs."   “Above 50 for 10”
-9.2"Very Good! Great stroke length! Keep extending fully and power through." “Under 30 for 3”
+8.1"You're halfway through—stay strong and focus on consistent strokes."
+8.2" Last 200 meters! Power through! Keep Going"
+**Stroke Length:
+9.1"You’re shortening your stroke; I need you to reach all the way forward and drive with your legs."  
+9.2"Very Good! Great stroke length! Keep extending fully and power through." 
 **Motivation: **
 10.1"Power 10! Maximum effort for the next ten strokes!"
 10.2"Keep pushing, you're stronger than this!"
@@ -57,7 +57,7 @@ Recovery:
 <img width="574" alt="image" src="https://github.com/user-attachments/assets/7e35fd30-52dc-46a7-bbbd-7565a5ca7fcc">
 Virtual coxs are designed to provide personalized feedback, enhance motivation, and bring the feeling of outdoor rowing into an indoor environment. The goal is to create an immersive and collaborative boating experience that makes gym training more engaging and effective, making boaters feel like they are rowing on water. It's both collective and social at the same time.
 Scene simulation shows: 
-When training, the screen will show different boating scenes, such as a calm lake, a fast-flowing river, a night under the stars, and even the coastline at sunrise. These realistic visual effects enhance the user's immersion, making them feel as if they are actually rowing in these environments.
+When training, the screen will show different boating scenes, such as a calm lake, a fast-flowing river, a night under the stars, and even the coastline at sunrise. These realistic visual effects enhance the user's immersion, making them feel like rowing in these environments.
 Real-time interaction with the virtual helmsman: 
 Users will receive real-time commands, synchronous prompts and motivational feedback from the virtual coxswain as if they were rowing with the natural helmsman on the boat.
 
