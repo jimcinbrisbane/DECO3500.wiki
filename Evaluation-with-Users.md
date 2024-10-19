@@ -1,6 +1,3 @@
-* Evidence of Genuine User Involvement
-
-* Methods Used
 ## Session 0
 <img width="341" alt="image" src="https://github.com/user-attachments/assets/93fa714b-d1eb-4cbb-9d6b-7bb02d8b458d">
 <img width="537" alt="image" src="https://github.com/user-attachments/assets/4cecb793-6a87-4077-bd42-09e0e7acc7f2">
