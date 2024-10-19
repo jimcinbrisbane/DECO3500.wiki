@@ -17,8 +17,8 @@ The work of Smith and Thompson further emphasizes the design of training systems
  
 These sources provided specific scenario-based support for the design of our virtual Helmsman system, ensuring that we were able to incorporate the actual needs of the Toowong Rowing Club in the design, providing a customized solution to meet the needs of the scene and team synchronization.
 
-* Insight
-
+## Insight
+Through a combination of academic and secondary research, we gained some key insights that provided powerful design guidance for Virtual Cox's application in the Toowong Rowing Club. First of all, social interaction and teamwork are crucial for boosting athletes' motivation. Through social interaction and team feedback, paddlers can enhance their training experience by sharing their progress and getting feedback. Through visual and auditory feedback, the virtual coxswinger enables the rowers to feel the atmosphere of team synchronization and collaboration even when training indoors, thus enhancing their training enthusiasm and motivation.
 
 ## Reference 
 * Zhang, Y., & Chen, X. (2020). The impact of social network sharing on fitness motivation. Journal of Sport and Health Science, 9(2), 135-143.
