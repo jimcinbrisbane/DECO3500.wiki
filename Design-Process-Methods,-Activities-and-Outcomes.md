@@ -6,7 +6,7 @@ Through literature analysis, we identified some key design implications, such as
 The research program, which included user interviews and workshops, helped us further identify design needs and improvements. From these initial studies, we adopted a virtual coxswain system that combined sound feedback and projection technology to enhance the team's synchronization and training experience.
 ![Ideation Notes](https://github.com/jimcinbrisbane/DECO3500/blob/main/img_wiki_page/Brainstorming%20Notes.jpg)
 
-* Scenario Development
+## Scenario Development
 ### Audio Cox
 ***
 
@@ -15,69 +15,44 @@ The research program, which included user interviews and workshops, helped us fu
 1.2"Maintain your momentum"  above 50 for 3
 1.3."Great pace! Keep it steady"  above 50 for 3
 1.4"You're dropping! You need to pick it up to maintain that rhythm!"  under 30 for 10
-
-***
 **2. Power **
 2.1"Great power, Keep pushing."  “30-50 for 3”
 2.2"Drive harder with each stroke!" “under 30 for 3”
 2.3"Keep pushing, keep that energy up, maximum efficiency!" “under 30 for 3”
 2.4"Your power's dropping, engage your legs, I need you to do a stronger pull." “under 30 for 3”
-
-***
 **3 Stroke Length: “above 50 for 3”**
 3.1"Reach all the way forward to get the most out of each pull."
 3.2"Your strokes are getting shorter; extend and drive through the legs."
-
-***
 **Split Time **
 4.1 "Good pace! You're on track."
 4.2 "Bring it down on the next push!"
 4.3 let's keep that momentum going."
-
-
-***
 **Technique Feedback: **
 5.1"Keep your back straight and drive through your legs."
 5.2"Engage your core, and let your arms finish the stroke."
-
-***
 **Motivation: **
 6.1"You're halfway through! Keep pushing; you're doing great!" (over 30 seconds))
 6.2"Final stretch—let's power through!" (over 1 minute)
-***
-
 **Heart Rate (if integrated with a heart rate monitor):**
-
 7.1"Keep it up" “Above 30 for 10”
 7.2"ease up, you're going too fast." “Above 50 for 10”
 7.3 You’re doing well! Keep this pace." “Consistent over 10”
 7.4"Ease off, Back it down." “Above 50 for 15”
-***
-
 **Distance Covered:**
 8.1"You're halfway through—stay strong and focus on consistent strokes." (over 30 seconds)
 8.2" Last 200 meters! Power through! Keep Going" (over 1 minute)
-
-***
-
 **Stroke Length: “Under 30 for 10”**
 9.1"You’re shortening your stroke; I need you to reach all the way forward and drive with your legs."   “Above 50 for 10”
 9.2"Very Good! Great stroke length! Keep extending fully and power through." “Under 30 for 3”
-
-***
 **Motivation: **
 10.1"Power 10! Maximum effort for the next ten strokes!"
 10.2"Keep pushing, you're stronger than this!"
-
-***
 **Form and Technique: **
 11.1"Watch your form—keep your back straight and drive through your legs, not just your arms."
 11.2"Engage your core; let your arms finish the stroke cleanly."
-
 ***
 Recovery: 
 12.1"Okay, we’ll ease off on the next 20 strokes."
-
 * Inspiration
 <img width="574" alt="image" src="https://github.com/user-attachments/assets/7e35fd30-52dc-46a7-bbbd-7565a5ca7fcc">
 Virtual coxs are designed to provide personalized feedback, enhance motivation, and bring the feeling of outdoor rowing into an indoor environment. The goal is to create an immersive and collaborative boating experience that makes gym training more engaging and effective, making boaters feel like they are rowing on water. It's both collective and social at the same time.
@@ -95,8 +70,8 @@ Users can view important performance data, such as stroke frequency, distance an
 <img width="259" alt="image" src="https://github.com/user-attachments/assets/69005840-f79a-461d-9a50-a7b84e6fbb8f">
 
 
-* UX goals
-1. Create a context-aware Cox and immersive environment that facilitates the collaborative rowing experience. The environment and the Cox should adapt to both rowers in real time, ensuring social presence and motivation beyond using a mobile app, a personal V.R. game, or reading numbers from the rowing machine. The collective user's rowing speed triggers situational cues to ensure an adaptive and responsive experience. The Cox should dynamically add feedback based on the rower's speed, pace, and surroundings.
+### UX goals
+1. Create a context-aware Cox and immersive environment that facilitates the collaborative rowing experience. The environment and the Cox should adapt to both rowers in real-time, ensuring social presence and motivation beyond using a mobile app, a personal V.R. game, or reading numbers from the rowing machine. The collective user's rowing speed triggers situational cues to ensure an adaptive and responsive experience. The Cox should dynamically add feedback based on the rower's speed, pace, and surroundings.
 
 2. Reduce cognitive overload by removing the effort required to read and process their performance data, allowing rowers to focus on the training, the pace, the flow, and teammates. Present important information using audio cues and ambient visualizations instead of charts, text, and numbers on the screen. Remove distracting visualizations that require excessive attention and complex interpretation.
 
