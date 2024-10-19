@@ -1,4 +1,4 @@
-* [Conference Poster & Promotional Material](https://github.com/jimcinbrisbane/DECO3500/wiki/Design-Process-Overview)
+* [Conference Poster & Promotional Material](https://github.com/jimcinbrisbane/DECO3500/wiki/Conference-Poster-&-Promotional-Material)
 * [Prototype Access and Instructions](https://github.com/jimcinbrisbane/DECO3500/wiki/Prototype-Access-and-Instructions)
 * [Summary: Problem Space and Solution](https://github.com/jimcinbrisbane/DECO3500/wiki/Problem-and-Solution)
 * [Design Process Methods, Activities and Outcomes](https://github.com/jimcinbrisbane/DECO3500/wiki/Design-Process-Methods,-Activities-and-Outcomes)
