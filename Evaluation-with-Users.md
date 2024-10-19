@@ -1,6 +1,12 @@
 * Evidence of Genuine User Involvement
 
 * Methods Used
+## Session 1
+<img width="425" alt="image" src="https://github.com/user-attachments/assets/8993cbe2-3f2b-4310-9428-c530dae31fd4">
+<img width="371" alt="image" src="https://github.com/user-attachments/assets/6376e5f2-bd2c-4785-89cf-162f2b503370">
+<img width="430" alt="image" src="https://github.com/user-attachments/assets/aa0ede56-507e-4b6d-b582-9e58779e2059">
+<img width="226" alt="image" src="https://github.com/user-attachments/assets/221362b4-dafe-475b-a470-60276afe504c">
+
 ## Session 2
 **Semi-Structured Interviews:** 
 Interview - Related to the mobile framework
