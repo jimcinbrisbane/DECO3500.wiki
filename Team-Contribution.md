@@ -62,6 +62,7 @@ The team put a considerable amount of effort into collating questions, figuring 
 ### Website Build for the Week 12 Tradeshows
 In preparing for the Tradeshows, we decided that the collateral we would bring in would include 2 Roeing machines, a computer and a projector to run the prototype, aswell as a poster describing the project, including a QR code to a website that I built to showcase the concept. This website can be found [here](https://nemoro.webflow.io/) This website is very image heavy, and includes multiple full-screen video elements to get a sense of action across to the user. Below you can see some screenshots of the website, but it is highly recommended to have a look for yourself!
 ![Screenshots of the website](https://github.com/jimcinbrisbane/DECO3500/blob/d4574eaf899518a0cf4bf01de17014e7cd97376d/img_wiki_page/photo-collage.png.png)
+Figure 1M - Website Screenshots collage
 
 ## Nemo 
 - Nill Contribution. Never found.
