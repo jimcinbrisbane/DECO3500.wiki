@@ -72,7 +72,7 @@ It has been suggested to provide positive feedback through music, color, etc., s
 The environment in the gym is considered to be an important factor affecting the exercise experience. Participants said that good equipment and atmosphere (such as a clean environment and suitable music) helped increase motivation to exercise.
 Some people mentioned that music has a great influence on them, thinking that the right music can improve the excitement of training and increase the enjoyment of exercise.
 7.** Personalized feedback on fitness**
-Participants want personalized, real-time feedback through virtual tools, such as adjusting feedback by detecting how often the paddler is paddling, to help them improve their technique in real-time.
+Participants want personalized, real-time feedback through virtual tools, such as adjusting feedback by detecting how often the rower is paddling, to help them improve their technique in real-time.
 They also mention that in addition to digital feedback (such as time or distance), visual and auditory feedback (such as color changes and music) can be more effective in maintaining focus and motivation while rowing.
 
 ### Analysis & Insight: Co-Design Workshop 
@@ -81,4 +81,45 @@ They also mention that in addition to digital feedback (such as time or distance
 ***
 
 ### Evaluation Activities
+During the development of the virtual cox, we conducted two evaluations. 
 
+**First Prototype Evaluation**
+
+The first was an expert heuristic assessment, where the expert provided suggestions for improving usability, feedback, and immersion. 
+
+![expert evaluation](https://github.com/jimcinbrisbane/DECO3500/blob/main/img_wiki_page/expert_evaluation.jpg)
+
+**Key Insight**
+1. Adjust camera angles and boating animations to increase realism and make users feel more immersive. 
+2. Add real-time feedback such as rowing speed and encouraging language to help users improve training performance. 
+3. Add teammate interaction information and progress bars to help users better understand their position and progress in the team.
+
+**Second Prototype Evaluation**
+
+In the second evaluation, we used semi-structured interviews and heuristic evaluations to gain insight into the user's experience when using the virtual Helmsman system. The evaluation focuses on the user's subjective feelings about the intuitiveness of the system, the effectiveness of the feedback mechanism, and the sense of immersion.
+
+![second time](https://github.com/jimcinbrisbane/DECO3500/blob/main/img_wiki_page/evaluation_2_.JPG)
+
+**Data Collection**
+
+Raw Data can be checked by [data](https://docs.google.com/document/d/1PH-_g-hpzSqxDa_KsflNDaCGMxCjlXs7FOEp7IOrQOA/edit?tab=t.0)
+
+**Participant_1:** She thinks that by focusing on virtual rowers, you can improve your posture rather than relying on purely digital data. She suggested improving the audio feedback so that it could better align with the rowing rhythm and would like to see more animated elements to add interest. In addition, she thought the visuals were potentially immersive, but it was hard to keep up with the data feedback the system provided. She suggested a larger screen and wanted to add sound effects such as rowing sounds to enhance the experience.
+ 
+**Participant_2:** She was pleased with the visuals and felt that adding realistic scenes (such as a river video) would further enhance the immersion. She also wants the system to provide more personalized rowing speed data to better understand training feedback. She also mentioned that the system can be expanded to use at home, but for now, it is still suitable for team training in the gym. 
+ 
+**Pariticpant_3:** She mentioned that the synchronization of virtual rowers is good and helps to improve the sense of collaboration in team rowing. She suggested adding sound effects (such as the sound of water-pounding blades) and more animation to enhance interactivity. 
+
+### Summary & Analysis: Evaluation
+
+**First evaluation (expert review) :** 
+
+Experts recommend improving the immersion of the system, adjusting camera angles and rowing animations to make the experience more realistic. At the same time, experts propose to add personalized feedback (such as rowing speed and encouragement tips) and team interaction feedback (such as displaying teammate information and progress bars) to improve user training effectiveness and engagement. 
+ 
+**The second evaluation (Toowong Rowing Club Member Test):** 
+
+User feedback focused on the actual use of the system, and they raised the need for team synchronization and personalized technical feedback, in particular to add more accurate synchronization rhythm and training data feedback. In addition, users believe that the system's visual and audio feedback helps to enhance the immersive and collaborative experience of training.
+
+### Insight: Evaluation
+
+First, immersion is the key to enhancing the user experience, and both experts and users recommend enhancing the sense of reality by adjusting camera angles, boating animations, and adding audio feedback; Secondly, personalized feedback is considered to be crucial for training improvement, and users want to obtain personalized data such as stroke speed and rhythm cues in real time. Finally, the need for team synchronization and collaboration is strong, and both experts and users recommend enhancing collaboration and synchronization among team members through visual and audio feedback. 
