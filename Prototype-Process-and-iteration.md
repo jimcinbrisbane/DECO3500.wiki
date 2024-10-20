@@ -23,8 +23,8 @@
 10. Use threading to allow time-based events, e.g. halfway, almost done, etc.
 11. remove the drum beat and move it to unity
 ### Unity
-1. First iteration was built based on user feedback from the co-design workshop. Design decisions such as environment, position in boat and avatar companion behavior/purpose was defined. See Figure 1 and 2. 
-2. Second iteration made modifications to the movements of the avatar to make them more realistic with rower expectations.
+1. First iteration was built based on user feedback from the co-design workshop. Design decisions such as environment, position in boat and avatar companion behavior/purpose was defined. See Figure 1 and 2. Also, the design of the visualisation took into consideration feedback from teaching staff with respect to emphasis on 'Social & Mobile' elements. This impacted the decision to include user data from a 'previous' rowing session to improve social aspects.
+2. Second iteration made modifications to the movements of the avatar to make them more realistic with rower expectations. This decision was based on internal team discussion. 
 
 ![](https://github.com/jimcinbrisbane/DECO3500/blob/main/wiki_images/userFeedback.png)
 Figure 1 - User Feedback example.
