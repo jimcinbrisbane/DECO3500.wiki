@@ -48,5 +48,13 @@ I worked on this deliverable and in doing so I was able to assist team responses
 ![](https://github.com/jimcinbrisbane/DECO3500/blob/main/wiki_images/Stand%202%20zoomed.png)
 Figure 9T - Development of heuristics.
 
+## Mitchell Anderson
+
+###Initial Idea pitching and formulation
+Post Week 6 feedback, we realised that our ideas and direction so far had been a bit vague, with the overall project focusing on 'Fitness and Motivation'. After we recieved this feedback, I realised that we needed to decide on a tangible project, with a select user group and fixed goal. From here I identified that I had connections to, and access to a select group of rowers that we could interview. From here I identified a problem space 
+
+### Liason with Toowong Rowing club
+
+
 ## Nemo 
 - Nill Contribution. Never found.
