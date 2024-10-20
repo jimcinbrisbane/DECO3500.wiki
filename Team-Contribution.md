@@ -50,11 +50,17 @@ Figure 9T - Development of heuristics.
 
 ## Mitchell Anderson
 
-###Initial Idea pitching and formulation
-Post Week 6 feedback, we realised that our ideas and direction so far had been a bit vague, with the overall project focusing on 'Fitness and Motivation'. After we recieved this feedback, I realised that we needed to decide on a tangible project, with a select user group and fixed goal. From here I identified that I had connections to, and access to a select group of rowers that we could interview. From here I identified a problem space 
+### Initial Idea pitching and formulation
+Post Week 6 feedback, we realised that our ideas and direction so far had been a bit vague, with the overall project focusing on 'Fitness and Motivation'. After we received this feedback, I realised that we needed to decide on a tangible project, with a select user group and fixed goal. From here I identified that I had connections to, and access to a select group of rowers that we could interview. From here I identified a problem space of not having a Cox help out during off-water sessions. The Cox is an important part of rowing on the water, providing motivation, directions, and technique feedback.
 
-### Liason with Toowong Rowing club
+### Liason with Toowong Rowing Club
+After deciding that we would run with a project surrounding Rowing in a club, we decided to run a Co-design workshop with some of the girls from Toowoong Rowing Club. I liaised with the Club member that I knew, and set up a meeting with 3 rowers that were interested in helping out with our project.
 
+### Running the Co-Design Workshop
+The team put a considerable amount of effort into collating questions, figuring out a run-plan for the workshop and creating a slideshow to use as background material for the workshop. After this was all done, and we were ready to go, I stepped up and ran the workshop from start to finish. While I am not a rower myself, I have been surrounded with it and been involved in some of the rowing events in Brisbane in the past as a photographer, so I am reasonably familiar with how rowing works. Because of this, I felt the most comfortable and knowledgable within the group to speak on matters about rowing, aswell as asking the right questions to guide the group toward meaningful responses.
+
+### Website Build for the Week 12 Tradeshows
+In preparing for the Tradeshows, we decided that the collateral we would bring in would include 2 Roeing machines, a computer and a projector to run the prototype, aswell as a poster describing the project, including a QR code to a website that I built to showcase the concept. This website can be found [here](https://nemoro.webflow.io/) 
 
 ## Nemo 
 - Nill Contribution. Never found.
