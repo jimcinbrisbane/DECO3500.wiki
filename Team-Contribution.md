@@ -78,5 +78,27 @@ Figure 1M - Website Screenshots collage
 ### Contribute in read.me
 ### Contribute to poster proofread
 ### Contribute in wiki
+
+## Teresa(Peibei) Wu
+
+In this project, I was mainly responsible for data collation and analysis. In the early research stage, I worked with the team to design the program of interview, observation and co-creation of the design workshop, and actively assisted in the process of the activity, taking photos and recording data. After the investigation, I sorted out all the collected data and made an in-depth analysis, which provided an important basis for the subsequent prototype design. 
+
+![design](https://github.com/jimcinbrisbane/DECO3500/blob/main/img_wiki_page/Discover_and_design_.jpg)
+![notes](https://github.com/jimcinbrisbane/DECO3500/blob/main/img_wiki_page/notes.jpg)
+![notes_2](https://github.com/jimcinbrisbane/DECO3500/blob/main/img_wiki_page/notes_2.jpg)
+![notes_3](https://github.com/jimcinbrisbane/DECO3500/blob/main/img_wiki_page/notes_3.jpg)
+ 
+During the prototyping phase, I continuously documented the entire process of product iteration through visual documentation to ensure that each adjustment and progress of the team was clearly recorded and tracked. 
+
+![prototype](https://github.com/jimcinbrisbane/DECO3500/blob/main/img_wiki_page/prototype.jpg)
+ 
+In the last two assessment stages, I also participated in the whole process and took charge of the interview, data recording and analysis. By analyzing expert feedback and data from user testing, I helped identify key points where the system needed improvement. At the same time, I was responsible for most of the data recording and analysis of the GitHub Wiki documents in the project. 
+ 
+These contributions helped the team better understand user requirements and drove system iteration and optimization.
+
+In addition, I was also responsible for the design of the poster
+![poster](https://github.com/jimcinbrisbane/DECO3500/blob/main/wiki_images/Poster.png)
+
+
 ## Nemo 
 - Nill Contribution. Never found.
