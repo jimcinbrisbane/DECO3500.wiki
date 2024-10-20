@@ -64,5 +64,19 @@ In preparing for the Tradeshows, we decided that the collateral we would bring i
 ![Screenshots of the website](https://github.com/jimcinbrisbane/DECO3500/blob/d4574eaf899518a0cf4bf01de17014e7cd97376d/img_wiki_page/photo-collage.png.png)
 Figure 1M - Website Screenshots collage
 
+## Jim
+### Linking the literature review to the social, mobile context
+### Design Interview Questions for preliminary findings
+### Design Slides for the first tradeshow and the first co-design workshop
+### Collect findings and discussions for the first co-design workshop
+### Evaluate our system requirement using the social framework and mobile experience framework, network multiplayer game heuristics and design interview questions based on the framework
+### Develop UX goals based on our findings and link Ang Li's exercise wearables findings
+### Developing and designing the rowing machine and audio cox
+### Contribute 1 rowing machine
+### Added water paddle sound to animation
+### Contribute a 3-minute long Rowing Session Data
+### Contribute in read.me
+### Contribute to poster proofread
+### Contribute in wiki
 ## Nemo 
 - Nill Contribution. Never found.
