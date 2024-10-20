@@ -23,9 +23,17 @@
 10. Use threading to allow time-based events, e.g. halfway, almost done, etc.
 11. remove the drum beat and move it to unity
 ### Unity
-1.
-2.
-3.
+1. First iteration was built based on user feedback from the co-design workshop. Design decisions such as environment, position in boat and avatar companion behavior/purpose was defined. See Figure 1 and 2. 
+2. Second iteration made modifications to the movements of the avatar to make them more realistic with rower expectations.
+
+![](https://github.com/jimcinbrisbane/DECO3500/blob/main/wiki_images/userFeedback.png)
+Figure 1 - User Feedback example.
+
+![](https://github.com/jimcinbrisbane/DECO3500/blob/main/wiki_images/flyingSpace.png)
+Figure 2 - Example of user feedback implementation, a non-boring experience with a rowing companion for motivation.
+
+
+
 x. Add drum beat to output line ready. I found out the animation reads off speed data, but the Arduino removes all accidental triggers; hence, it should link to the animation
 y. Link them to the animation to ensure accuracy.
 z. Change audio to match virtual realism
