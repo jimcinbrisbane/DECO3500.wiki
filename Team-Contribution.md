@@ -33,6 +33,9 @@ Figure 6T - User Evaluation of proposed design, solution brief.
 ![](https://github.com/jimcinbrisbane/DECO3500/blob/main/wiki_images/UserEval.png)
 Figure 7T - User evaluation of proposed design, user trial.
 
+### Presentation (Tradeshow)
+I was present at the tradeshow to assist the team by introducing visitors to our project and helping them with there 'logable' requirement. I produced the visualisation necessary for the demo and also provided a [digital flyer](https://docs.google.com/presentation/d/1U4W39fT4bAYnHvv2UHYmZwovLiZBv45j/edit#slide=id.g30a572a6de0_0_0). The flyer is not all my original content, a lot of it was recycled from previous project slideshows created by other team members, I just modified some content for the event. 
+
 ### Ethical Consideration
 I worked on this deliverable, I read the prescribed papers, reflected on ethics, proposed the additional activity of a 'Moral Value Map' and coordinated the activity within a studio. I provided the written content in the 'Ethical Considerations' chapter.
 
