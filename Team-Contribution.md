@@ -81,20 +81,36 @@ Figure 1M - Website Screenshots collage
 
 ## Teresa(Peibei) Wu
 
-In this project, I was mainly responsible for data collation and analysis. In the early research stage, I worked with the team to design the program of interview, observation and co-creation of the design workshop, and actively assisted in the process of the activity, taking photos and recording data. After the investigation, I sorted out all the collected data and made an in-depth analysis, which provided an important basis for the subsequent prototype design. 
+### 1. Design and support of preliminary research
+**Participate in design interviews, observations and co-creation of design workshop proposals, and assist in data collection, photography and recording during activities.** 
 
 ![design](https://github.com/jimcinbrisbane/DECO3500/blob/main/img_wiki_page/Discover_and_design_.jpg)
+
+
+### 2. Data collation and analysis 
+ 
+**Responsible for the collation and in-depth analysis of research data, which provided important support for the subsequent prototype design.**
+
+In this project, I was mainly responsible for data collation and analysis. In the early research stage, I worked with the team to design the program of interview, observation and co-creation of the design workshop, and actively assisted in the process of the activity, taking photos and recording data. After the investigation, I sorted out all the collected data and made an in-depth analysis, which provided an important basis for the subsequent prototype design. 
+
 ![notes](https://github.com/jimcinbrisbane/DECO3500/blob/main/img_wiki_page/notes.jpg)
 ![notes_2](https://github.com/jimcinbrisbane/DECO3500/blob/main/img_wiki_page/notes_2.jpg)
 ![notes_3](https://github.com/jimcinbrisbane/DECO3500/blob/main/img_wiki_page/notes_3.jpg)
  
-During the prototyping phase, I continuously documented the entire process of product iteration through visual documentation to ensure that each adjustment and progress of the team was clearly recorded and tracked. 
+### 3. Documentation of product iterations 
+ 
+**During the prototyping phase, the product iteration process is continuously documented visually to ensure that the team's design progress is effectively tracked.**
 
 ![prototype](https://github.com/jimcinbrisbane/DECO3500/blob/main/img_wiki_page/prototype.jpg)
+
+### 4. Active participation in the evaluation phase 
+ 
+**Participated in two evaluations, responsible for interviews, data recording and analysis, and helped identify system improvement points.**
  
 In the last two assessment stages, I also participated in the whole process and took charge of the interview, data recording and analysis. By analyzing expert feedback and data from user testing, I helped identify key points where the system needed improvement. At the same time, I was responsible for most of the data recording and analysis of the GitHub Wiki documents in the project. 
  
 These contributions helped the team better understand user requirements and drove system iteration and optimization.
+
 
 In addition, I was also responsible for the design of the poster
 ![poster](https://github.com/jimcinbrisbane/DECO3500/blob/main/wiki_images/Poster.png)
