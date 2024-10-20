@@ -112,6 +112,13 @@ In the last two assessment stages, I also participated in the whole process and 
 These contributions helped the team better understand user requirements and drove system iteration and optimization.
 
 
+### 5. GitHub Wiki data management 
+ 
+**Responsible for recording and analyzing most of the data in the GitHub Wiki documentation, ensuring the comprehensive collation and visual presentation of project information.**
+
+Most of the images displayed on github are taken and managed by me.
+
+
 In addition, I was also responsible for the design of the poster
 ![poster](https://github.com/jimcinbrisbane/DECO3500/blob/main/wiki_images/Poster.png)
 
