@@ -60,7 +60,8 @@ After deciding that we would run with a project surrounding Rowing in a club, we
 The team put a considerable amount of effort into collating questions, figuring out a run-plan for the workshop and creating a slideshow to use as background material for the workshop. After this was all done, and we were ready to go, I stepped up and ran the workshop from start to finish. While I am not a rower myself, I have been surrounded with it and been involved in some of the rowing events in Brisbane in the past as a photographer, so I am reasonably familiar with how rowing works. Because of this, I felt the most comfortable and knowledgable within the group to speak on matters about rowing, aswell as asking the right questions to guide the group toward meaningful responses.
 
 ### Website Build for the Week 12 Tradeshows
-In preparing for the Tradeshows, we decided that the collateral we would bring in would include 2 Roeing machines, a computer and a projector to run the prototype, aswell as a poster describing the project, including a QR code to a website that I built to showcase the concept. This website can be found [here](https://nemoro.webflow.io/) 
+In preparing for the Tradeshows, we decided that the collateral we would bring in would include 2 Roeing machines, a computer and a projector to run the prototype, aswell as a poster describing the project, including a QR code to a website that I built to showcase the concept. This website can be found [here](https://nemoro.webflow.io/) This website is very image heavy, and includes multiple full-screen video elements to get a sense of action across to the user. Below you can see some screenshots of the website, but it is highly recommended to have a look for yourself!
+
 
 ## Nemo 
 - Nill Contribution. Never found.
