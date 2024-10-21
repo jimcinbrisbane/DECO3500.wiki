@@ -12,7 +12,10 @@ The user group for our project is the Toowong Rowing Club rowers. They regularly
 ***
 
 ## Research Activities, Data Collection, Analysis and Insights
-To gain a deeper understanding of rowers' needs and behaviours, we designed and implemented the following research activities.
+We designed and implemented the following research activities to gain a deeper understanding of rowers' needs and behaviours.
+
+***
+
 <img width="341" alt="image" src="https://github.com/user-attachments/assets/93fa714b-d1eb-4cbb-9d6b-7bb02d8b458d">
 <img width="537" alt="image" src="https://github.com/user-attachments/assets/4cecb793-6a87-4077-bd42-09e0e7acc7f2">
 <img width="482" alt="image" src="https://github.com/user-attachments/assets/26dba551-69e1-441f-aabd-8bf040599d17">
@@ -118,7 +121,6 @@ During the development of the virtual cox, we conducted two evaluations.
 
 The first was an expert heuristic assessment, where the expert provided suggestions for improving usability, feedback, and immersion. 
 
-![expert evaluation](https://github.com/jimcinbrisbane/DECO3500/blob/main/img_wiki_page/expert_evaluation.jpg)
 <img width="425" alt="image" src="https://github.com/user-attachments/assets/8993cbe2-3f2b-4310-9428-c530dae31fd4">
 <img width="371" alt="image" src="https://github.com/user-attachments/assets/6376e5f2-bd2c-4785-89cf-162f2b503370">
 <img width="430" alt="image" src="https://github.com/user-attachments/assets/aa0ede56-507e-4b6d-b582-9e58779e2059">
