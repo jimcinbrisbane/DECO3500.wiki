@@ -173,7 +173,8 @@ Through direct observation of the user's operation, record their interaction wit
 **Bodystorming**
 Observe rowers on the river; if there is a cox, how will they "conduct" the rowing team?
 
-**Heuristic Evaluation: **
+**Heuristic Evaluation:**
+
 Heuristics summarizes the ‘Project Heuristics’ to fit the session timeline.
 Heuristics:
 The application should be interesting enough to distract the user from boredom.
