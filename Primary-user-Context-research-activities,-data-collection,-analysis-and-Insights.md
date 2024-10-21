@@ -40,11 +40,7 @@ Several rowing machines are close to each other in the gym, creating a group tra
 Although the gym environment is different from the sensory feedback (visual, auditory) of outdoor rowing, this setting allows participants to train continuously in any weather or water conditions.
 **Interview**
 The ideation activity begins with an n=1 interview with a rower at the rowing club conducted in the Toowong rowing club. 
-**The goals are**
-1. Explore interviewees' views on individual and collective movement patterns.
-2. Explore what motivates interviewees to exercise
-3.What are the exercise habits(individual/collective) of the interviewees/others(from interviewees' observation)
-**Question samples**
+
 1. It seems like rowers use both rowing machines and rowing on an actual boat; when do you prefer one? Does your routine look a lot different when using them? Is your goal different from rowing on a device to rowing along the river?
 2. Do you always row with other people? What does that look like, and how do you coordinate rowing with others? Do you always get to row with people you like?
 3. Are there any problems regarding coordinating rowing times within your crew? Are there any frustrating scenarios when you are training or competing? Can it be better?
@@ -52,6 +48,12 @@ The ideation activity begins with an n=1 interview with a rower at the rowing cl
 5. Tell me about your most memorable rowing experience
 6. Who do you respect the most in the rowing club, and why? Is there a story relating to them?
 7. What is the role of Cox? How do they make decisions? How do they coordinate with the rowers?
+
+**The goals are**
+1. Explore interviewees' views on individual and collective movement patterns.
+2. Explore what motivates interviewees to exercise
+3.What are the exercise habits(individual/collective) of the interviewees/others(from interviewees' observation)
+**Interview Question**
 
 ****Then we observed the morning among the river at 5 am.****
 We observe and record the performance of individual and collective motivation and analyze the role of technology in the club's different activities.
