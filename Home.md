@@ -4,7 +4,7 @@ This project aims to design a virtual cox for the rowing community to enhance th
  
 The virtual cox is designed to simulate the experience of boating on the water with real-time feedback and collective synchronous support. The virtual cox not only helps each rower maintain the rhythm but also improves the performance of the entire team through feedback mechanisms. Collective synchronization is enhanced through visual and auditory feedback, allowing rowers to gain a clear understanding of their coordination with the team, thereby enhancing the efficiency and achievement of the overall movement. 
  
-Based on Arduino sensors and the Unity engine, the system converts rowers' paddle speed, rhythm, and team performance data into instant feedback. Through the real-time support of the virtual helmsman, even in the indoor rowing scene, rowers can still feel the group paddling experience similar to water rowing, thereby improving their training effect and cooperation ability.（will keep update）
+Based on Arduino sensors and the Unity engine, the system converts rowers' paddle speed, rhythm, and team performance data into instant feedback. Through the real-time support of the virtual helmsman, even in the indoor rowing scene, rowers can still feel the group paddling experience similar to water rowing, improving their training effect and cooperation ability.
 
 ### [Conference Poster & Promotional Material](https://github.com/jimcinbrisbane/DECO3500/wiki/Conference-Poster-&-Promotional-Material)
 
